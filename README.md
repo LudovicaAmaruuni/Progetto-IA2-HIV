@@ -17,5 +17,5 @@ Per eseguire il codice è necessario installare:
 `numpy`
 
 ## Autori
--Ludovica Astrid Amarù (2089317)
--Giuseppe Giulio Sardelli (2034806)
+- Ludovica Astrid Amarù (2089317)
+- Giuseppe Giulio Sardelli (2034806)
