@@ -1,7 +1,6 @@
-Questo è un progetto che analizza il dataset clinico **ACTG 175** per modellare la risposta terapeutica in pazienti affetti da HIV. 
-
+Questo è un progetto che analizza il dataset clinico **ACTG 175** per valutare l'efficacia dei trattamenti e predire l'evoluzione immunologica dei pazienti.
 ## Obiettivi del Progetto
-1. **Classificazione Binaria** per l'identificazione del rischio di fallimento clinico (`cid`).
+1. **Classificazione** per l'identificazione del rischio di fallimento clinico (`cid`).
 2. **Regressione** per la stima del conteggio dei linfociti CD4 a 20 settimane (`cd420`).
 
 ## Struttura del Repository
@@ -10,8 +9,13 @@ Questo è un progetto che analizza il dataset clinico **ACTG 175** per modellare
 - `Presentazione_AIDS.pdf`: slide riassuntive del progetto.
 
 Per eseguire il codice è necessario installare:
-`pip install ucimlrepo pandas seaborn scikit-learn matplotlib numpy`
+`pip install ucimlrepo`
+`pandas`
+`seaborn`
+`scikit-learn`
+`matplotlib`
+`numpy`
 
 ## Autori
 -Ludovica Astrid Amarù (2089317)
--Giusppe Giulio Sardelli (2034806)
+-Giuseppe Giulio Sardelli (2034806)
